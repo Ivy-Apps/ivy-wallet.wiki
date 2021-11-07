@@ -4,6 +4,10 @@ Our app is simple and has an elegant data structure.
 Imagine Ivy Wallet like a LEGO constructor. We give you all the building blocks you need to manage your finances - it's up to you what you'll build. The only limit is your imagination!
 
 It has 4 building blocks and once you understand them you can manage your money with ease.
+- [Transactions](#Transaction)
+- [Account](#Account)
+- [Category](#Category)
+- [Base Currency](#Base-Currency)
 
 ## Building Blocks
 ### Transaction
