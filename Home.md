@@ -9,6 +9,8 @@ It has 4 building blocks and once you understand them you can manage your money 
 - [Category](#Category)
 - [Base Currency](#Base-Currency)
 
+For additional questions and detailed information visit our [Help Center](#Help-Center).
+
 ## Building Blocks
 ### Transaction
 A transaction represents a **movement of money**. It can be either Income, Expense, or Transfer between accounts.
@@ -63,5 +65,59 @@ Categories help you to **organize your transactions**. This way you can track fo
 The currency in which you'll see overall balance, income, and spending. Imagine it as **the currency in which you'll see your money**. For example, if you have accounts in USD, EUR, and BTC but your base currency is USD - you'll see your overall balance in USD.
 
 ## Help Center
+_Work in progress..._
+### Onboarding
+- Google Account
+- Offline Account
+- Import Data
+- Start Fresh
+- Choose Base Currency
+- Create Accounts
+- Create Categories
+
+### Accounts
+- Create an account
+- Edit an account
+- Adjust account's balance
+- Change account's currency
+- Delete account
+- Reorder accounts
+
+### Categories
+- Create a category
+- Edit a category
+- Delete category
+- Reorder categories
+
+### Planned Payment
+- One-time planned payment
+- Recurring planned payment
+- Pay/Get planned payment
+- Change planned payment due date
+- Edit recurring planned payment
+- Delete planned payment
+
+### Statistics
+- Expense Pie Chart
+- Income Pie Chart
+- Account Statistics
+- Category Statistics
+
+### Budgets
+- Create a budget
+- Edit a budget
+
+### Reports
+- Create a report
+- Edit a report
+- Export to CSV
+
+### Settings
+- Change name
+- Export data to CSV
+- Import CSV
+- Lock app
+- Change base currency
+
 
 ## FAQs
